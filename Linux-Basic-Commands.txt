@@ -1,0 +1,574 @@
+md@JARVIX:~$ history
+    1  ls
+    2  pwd
+    3  history
+    4  ls
+    5  sudo md
+    6  ls
+    7  sudo apt update
+    8  ls
+    9  cd mdswl
+   10  cd user
+   11  cd mdswa
+   12  sudo usermod -l md mdswa
+   13  sudo usermod -l mdswa md
+   14  sudo usermod -d /home/mdswa -m mdswa
+   15  sudo passwd mdswa
+   16  touch file{1..3}
+   17  ls
+   18  mkdir folder
+   19  ls
+   20  cd folder
+   21  touch file{1..5}
+   22  ls
+   23  cat > file1
+   24  cat > file2
+   25  cat file1
+   26  ls
+   27  nano file1
+   28  cat > file1
+   29  cat file1
+   30  vi file1
+   31  cat file1
+   32  mkdir mainwork
+   33  ls
+   34  cd mainwork
+   35  mkdir newFolder
+   36  cd newFolder
+   37  touch file{1..5}
+   38  ls
+   39  cat > file1
+   40  cat > file2
+   41  cat > file3
+   42  cat > file4
+   43  cat > file5
+   44  chmod 444 file1
+   45  chmod 222 file2
+   46  chmod 111 file3
+   47  touch .hidden
+   48  ls
+   49  chmod 070 .hidden
+   50  ls -lrt
+   51  ls -lart
+   52  cat file1
+   53  cat file2
+   54  cat file3
+   55  cat .hidden
+   56  sleep 300 &
+   57  renice -n 10 -p 559
+   58  ps -l
+   59  ps -l -p 559
+   60  kill 559
+   61  ps -l
+   62  cd ~
+   63  nohup 400 &
+   64  ps -ef | grep sleep
+   65  ls
+   66  tree
+   67  sudo apt  install tree
+   68  tree
+   69  cd mainwork
+   70  mkdir testfolder
+   71  mkdir folder2
+   72  rmdir folder2
+   73  cd testfolder
+   74  mkdir folder2
+   75  cd folder2
+   76  cd ..
+   77  rmdir folder2
+   78  cd ..
+   79  cd testfolder
+   80  touch f{1..5}
+   81  cd ..
+   82  tar --exclude="testfolder/f3" -czvf testfolder
+   83  tar --exclude='testfolder/f3' -czvf testfolder
+   84  tar --exclude='testfolder/f3' -czvf testfolder.tar.gz testfolder
+   85  tar -tzvf testfolder.tar.gz
+   86  mkdir extractFolder
+   87  chmod 444 extractFolder
+   88  tar -xvf testfolder.tar.gz extractFolder
+   89  tar -xvf testfolder.tar.gz -C extractFolder
+   90  tar -xzf testfolder.tar.gz -C extractFolder
+   91  chmod 755 extractFolder
+   92  tar -xvf testfolder.tar.gz -C extractFolder
+   93  nano extractFolder/testfolder/f1
+   94  zip -er protected.zip extractFolder/testfolder/*
+   95  sudo apt install zip
+   96  zip -er protected.zip extractFolder/testfolder/*
+   97  unzip protected.zip
+   98  unzip protected.zip -d extracted
+   99  cd ~
+  100  tree
+  101  tree mainwork
+  102  tree -a mainwork
+  103  cd myScript
+  104  vi file_01.sh
+  105  cat file_01.sh
+  106  ./file_01.sh
+  107  chmod a+x file_01.sh
+  108  ./file_01.sh
+  109  bash file_01.sh
+  110  chmod a-x file_01.sh
+  111  bash file_01.sh
+  112  ./file_01.sh
+  113  chmod a+x file_01.sh
+  114  vi file_02.sh
+  115  bash file_02.sh
+  116  ls -l
+  117  cd ..
+  118  ./myScript/file_01.sh
+  119  ./myScript/file_02.sh
+  120  cd myScript
+  121  vi file_03.sh
+  122  bash file_03.sh
+  123  vi file_03.sh
+  124  bash file_03.sh
+  125  vi file_03.sh
+  126  bash file
+  127  bash file_03.sh
+  128  hostname
+  129  vi file_04.sh
+  130  bash file_04.sh
+  131  vi file_05.sh
+  132  bash file_05.sh
+  133  cd ..
+  134  ls
+  135  mkdir myScript
+  136  script
+  137  ls
+  138  cat typescript
+  139  ls
+  140  cat typescript
+  141  script
+  142  cd myScript
+  143  vi file_06.sh
+  144  bash file_06.sh
+  145  vi file_07.sh
+  146  bash file_07.sh
+  147  vi file_07.sh
+  148  bash file_07.sh
+  149  vi file_07.sh
+  150  bash file_07.sh
+  151  vi file_07.sh
+  152  bash file_07.sh
+  153  vi file_07.sh
+  154  bash file_07.sh
+  155  vi file_07.sh
+  156  bash file_07.sh
+  157  vi file_07.sh
+  158  bash file_07.sh
+  159  vi file_08.sh
+  160  bash file_08.sh
+  161  vi file_08.sh
+  162  bash file_08.sh
+  163  vi file_08.sh
+  164  cd typescript
+  165  cat typescript
+  166  histroy
+  167  history
+  168  ls
+  169  cd myScript
+  170  vi file_09.sh
+  171  bash file_09.sh
+  172  vi file_09.sh
+  173  bash file_09.sh
+  174  vi file_09.sh
+  175  bash file_09.sh
+  176  vi file_09.sh
+  177  bash file_09.sh
+  178  vi file_09.sh
+  179  bash file_09.sh
+  180  vi file_09.sh
+  181  bash file_09.sh
+  182  vi file_09.sh
+  183  bash file_09.sh
+  184  vi file_09.sh
+  185  bash file_09.sh
+  186  vi file_09.sh
+  187  bash file_09.sh
+  188  vi file_09.sh
+  189  bash file_09.sh
+  190  vi file_09.sh
+  191  bash file_09.sh
+  192  vi file_09.sh
+  193  bash file_09.sh
+  194  vi file_09.sh
+  195  bash file_09.sh
+  196  vi file_09.sh
+  197  bash file_09.sh
+  198  vi file_09.sh
+  199  bash file_09.sh
+  200  vi file_09.sh
+  201  bash file_09.sh
+  202  vi file_09.sh
+  203  bash file_09.sh
+  204  vi file_09.sh
+  205  bash file_09.sh
+  206  vi file_09.sh
+  207  bash file_09.sh
+  208  vi file_09.sh
+  209  bash file_09.sh
+  210  vi file_09.sh
+  211  cd ~
+  212  ping -C 1 www.google.com
+  213  ping -c 1 www.google.com
+  214  ping -c 1 hosting.com
+  215  ping -c  hosting.com
+  216  ping  hosting.com
+  217  ping -c 1 hosting.com
+  218  ping -c 1 www.google.com
+  219  history
+  220  ls
+  221  tar -czvf folderTZ.tar.gz folder
+  222  ls
+  223  history
+  224  htop
+  225  sudo apt  install htop
+  226  htop
+  227  top
+  228  ls
+  229  cat typescript
+  230  ls
+  231  mkdir folderPr
+  232  ls
+  233  cd folderpr
+  234  cd folderPr
+  235  touch file{1..5}
+  236  cat > file1
+  237  cat > file2
+  238  cat > file3
+  239  cat >> file4
+  240  lds
+  241  ls
+  242  cd ~
+  243  ls
+  244  tar -cvf folderPr.tar folderPr/
+  245  ls
+  246  tar -tvf folderPr.tar
+  247  tar -tvf /folderPr/file1
+  248  tar -tvf \./folderPr/file1
+  249  tar -tvf ./folderPr.tar/folderPr/file1
+  250  tar -tvf folderPr.tar/folderPr/file1
+  251  tar -xOf folderPr.tar folderPr/file1
+  252  ll -lart
+  253  ll -lrt
+  254  mkdir try
+  255  ll -lrt
+  256  ll -lart
+  257  ll -lt
+  258  ls -l | grep "^d"
+  259  ls -R *.txt
+  260  cd folderPr
+  261  ls -R *.txt
+  262  ls
+  263  cd ~
+  264  ifconfig
+  265  sudo apt install net-tools
+  266  ifconfig
+  267  ping -a
+  268  history
+  269  whatis fack
+  270  what is fack
+  271  whatis ls
+  272  whatis fsck
+  273  whatis mv
+  274  ls
+  275  vi practice
+  276  ls
+  277  ls -lrt
+  278  ls -lart
+  279  ls -a
+  280  ls -lrt
+  281  ls -lt
+  282  ls -l
+  283  whoami
+  284  uname
+  285  sleep 300 &
+  286  bg %1
+  287  bg %593
+  288  bg % 593
+  289  jobs
+  290  ps aux'
+  291  ps aux
+  292  ps
+  293  ps -a
+  294  fg
+  295  kill
+  296  kill 597
+  297  kill 593
+  298  sleep 300
+  299  jobs
+  300  sleep 300 &
+  301  kill 600
+  302  ps
+  303  ps -l | grep "sleep"
+  304  sleep 300 &
+  305  ps -l | grep "sleep"
+  306  kill 609
+  307  ps -l | grep "sleep"
+  308  whatis ssh
+  309  whatis mount
+  310  mount
+  311  mkdir -p folderSt/folderIn
+  312  ls
+  313  cd folderSt
+  314  ls
+  315  cd folderIn
+  316  cd ~
+  317  whatis tulnp
+  318  locate folderSt
+  319  sudo apt install plocate
+  320  locate folderSt
+  321  sudo apt install plocate
+  322  ping google.com
+  323  history
+  324  ls
+  325  cat > test1
+  326  cat test1
+  327  cat >> test1
+  328  cat test1
+  329  ls -lt
+  330  ls -al
+  331  cat test1
+  332  cat try
+  333  touch test2
+  334  echo "this is second file" > test2
+  335  cat test2
+  336  cp test1 test2
+  337  cat test1
+  338  cat test2
+  339  cd try
+  340  ls
+  341  cat > file3
+  342  ls
+  343  cd ~
+  344  ln -s /try/file3 abc.txt
+  345  ls
+  346  cat abc.txt
+  347  cd abc.txt
+  348  pwd
+  349  ln -s /home/md/try/file3 abc.txt
+  350  ln -s /home/md/try/file3 abc2.txt
+  351  ls
+  352  cat abc2
+  353  cat abc2.txt
+  354  rm abc.txt
+  355  ls
+  356  cat abc2.tst
+  357  cat abc2.txt
+  358  ps
+  359  top
+  360  cut -d: -f1 /etc/passwd
+  361  sudo userdel mail
+  362  cut -d: -f1 /etc/passwd
+  363  sudo adduser mdswaley
+  364  cut -d: -f1 /etc/passwd
+  365  chown mdswaley file1
+  366  ls -lrt
+  367  sudo chown mdswaley file1
+  368  ls -lrt
+  369  sudo chgrp mdswaley file1
+  370  ls -lrt
+  371  chmod 777 file1
+  372  sudo chmod 777 file1
+  373  ls -lart
+  374  history
+  375  ls -lt
+  376  ls
+  377  ls -l
+  378  history
+  379  cat /proc/cpuinfo
+  380  ls
+  381  cd foldderPr
+  382  cd folderPr
+  383  ls
+  384  cd ~
+  385  tar -xvf folderPr.tar --strip-components=2 try/
+  386  tar -xvf folderPr.tar --strip-components=2 try
+  387  tar -xvf folderPr.tar --strip-components=2 -C try
+  388  cd try
+  389  ls
+  390  cd ~
+  391  tar -xvf folderPr.tar --strip-components=1 -C try
+  392  cd try
+  393  ls
+  394  cd ~
+  395  whatis tac
+  396  whatis df -h
+  397  whatis df
+  398  whatis du
+  399  du -sh
+  400  whatis ping
+  401  clear
+  402  mkdir classTest
+  403  touch file1
+  404  cat > file1
+  405  sudo adduser audituser
+  406  sudo groupadd audit
+  407  mv file1 classTest/
+  408  cd classTest
+  409  ls
+  410  cat file1
+  411  ls -lrt
+  412  chown audituser file1
+  413  sudo chown audituser file1
+  414  cd ~
+  415  history
+  416  chmod a+s classTest
+  417  ls -lrt
+  418  chmod 755 classTest
+  419  ls -lrt
+  420  tar -cvf classTest.tar classTest/
+  421  tar -tf classTest.tar
+  422  split -b 50M classTest.tar backup_part_
+  423  ls
+  424  ls -lrt
+  425  cat backup_part_* > classTest.tar
+  426  ls -lrt
+  427  cat backup_part_aa
+  428  ls
+  429  mkdir classTest2
+  430  cd classTest2
+  431  mkdir dir1
+  432  cd dir1
+  433  touch file12 file13 file14
+  434  ls
+  435  cat > file12
+  436  cat file13
+  437  cat > file13
+  438  cat > file14
+  439  cat file12
+  440  mkdir dir2
+  441  cd dir2
+  442  touch file21 file22 file23
+  443  echo "this is file21" > file21
+  444  echo "this is file22" > file22
+  445  echo "this is file23" > file23
+  446  cd ../../
+  447  mkdir dir3
+  448  touch file{12..21}
+  449  rm file{12..21}
+  450  cd dir3
+  451  cd ~
+  452  tree classTest2
+  453  cd classTest2/dir3
+  454  touch file{12-21}
+  455  touch file{13-22}
+  456  touch file{14-23}
+  457  ls
+  458  rm file{12-21} file{13-22} file{14-23}
+  459  ls
+  460  touch file{12..21}
+  461  touch file{13..22}
+  462  touch file{14..23}
+  463  ls
+  464  cd ~
+  465  tree classTest2
+  466  history
+  467  w
+  468  uptime
+  469  ls -lr
+  470  ls -lrt
+  471  ls -l
+  472  ls -h
+  473  ls -sh
+  474  ls
+  475  cd classTest
+  476  ls
+  477  cd ~
+  478  cd folderPr
+  479  ls
+  480  cd ~'
+  481  cd ~
+  482  tar -xvf folder.tar /folder.tar/file1
+  483  pwd
+  484  tar -xvf folder.tar /folderPr.tar/file1
+  485  tar -xvf folder.tar /home/md/folderPr.tar/file1
+  486  tar -xvf folderPr.tar /home/md/folderPr.tar/file1
+  487  tar -xvf folderPr.tar folderPr/file1
+  488  ls
+  489  cd folderPr
+  490  ls
+  491  cd ~
+  492  nslookup
+  493  ifconfig
+  494  history
+  495  nslookup
+  496  curl ifconfig.me
+  497  history
+  498  ls
+  499  cd classTest
+  500  ls
+  501  cd ~
+  502  cd folderSt
+  503  ls
+  504  cd folderIn
+  505  ls
+  506  cd ~
+  507  find file_02.sh
+  508  grep file_02.sh
+  509  find file_03.sh
+  510  find . -name file_03.sh
+  511  cd myScript
+  512  ls
+  513  cat file_01.sh
+  514  ls
+  515  cat file_02.sh
+  516  cat file_03.sh
+  517  cat file_04.sh
+  518  hostname
+  519  cat file_05.sh
+  520  cat file_06.sh
+  521  cat file_07.sh
+  522  cat file_08.sh
+  523  ls
+  524  find . -type f -mtime -10
+  525  find . -mtime -10
+  526  find ~/ -type f -mtime -10
+  527  cd folder
+  528  ls
+  529  find . -mtime -10
+  530  find . -type f -mtime -10
+  531  find . -type f -mtime +10
+  532  ls -lrt
+  533  touch file6
+  534  ls
+  535  ls -lrt
+  536  history
+  537  ls
+  538  clear
+  539  ls
+  540  find . -type f -size +10m
+  541  find . -type f -size +10M
+  542  find . -type f -size +10KB
+  543  find . -type f -size +10K
+  544  find . -type f -size +10k
+  545  ls -lrt
+  546  ls -lrt folderSt
+  547  find . -type f -perm 755
+  548  ls
+  549  cat abc2.txt
+  550  history
+  551  ls
+  552  vi aaa
+  553  ls
+  554  grep -c "hello" aaa
+  555  grep -c "*hello" aaa
+  556  grep -c "hello" aaa
+  557  grep -C "hello" aaa
+  558  grep -wc "hello" aaa
+  559  grep -cw "hello" aaa
+  560  vi aaa
+  561  grep -o "hello" aaa
+  562  grep -o "hello" aaa | wc -l
+  563  find . -type f -perm 455
+  564  find . -type f -perm 644
+  565  cat /etc/shells
+  566  cat /etc/pswt
+  567  cat /etc/passwd
+  568  cat /etc/redhat-release
+  569  cat /etc/centos-release
+  570  hostnamectl
+  571  history
+  572  grep -o "hello" aaa
+  573  history
